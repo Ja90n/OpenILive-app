@@ -1,6 +1,6 @@
 {
- "version": 42,
- "file": "openilive-42.apk",
+ "version": 43,
+ "file": "openilive-43.apk",
  "size": 6719035,
- "notes": "Eerste versie met updateknop. Faders springen niet meer, Main zit op slot en de app verbindt vanzelf opnieuw."
+ "notes": "Testversie om het bijwerken te proberen. Verder gelijk aan versie 42."
 }
